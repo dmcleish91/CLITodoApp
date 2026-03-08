@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="CLITodoApp.vcxproj" Id="b1e0f5a0-1234-4b6e-9c3d-abcdef012345" />
+</Solution>
